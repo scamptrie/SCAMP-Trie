@@ -1,6 +1,9 @@
 # SCAMP-Trie: Structure-Guided Compression, Allocation, and Mapping for Storage-Efficient IPv6 Lookup Pipelines
 
-SCAMP-Trie is a trie-structure-guided approach that jointly performs compression, allocation, and mapping for trie-based IPv6 lookup pipelines. This repository contains the reference implementation and evaluation framework accompanying our **SIGCOMM 2026** paper:
+SCAMP-Trie is a trie-structure-guided approach that jointly performs compression, allocation, and mapping for trie-based IPv6 lookup pipelines.
+This repository accompanies our **SIGCOMM 2026** paper and includes the C++
+implementation, the evaluation framework, and the [FPGA reference implementation](FPGA/)
+of the SCAMP-Trie IPv6 lookup pipeline.
 
 > *"Trie-Structure-Guided Compression, Allocation, and Mapping for Storage-Efficient IPv6 Lookup Pipelines"*
 
@@ -23,6 +26,7 @@ scamptrie/
 │   ├── moo/                # Multi-objective optimization (simulated annealing)
 │   └── utils/              # RAM pool, BMP manager, hash table, memory init
 │
+├── FPGA/                   # SystemVerilog reference implementation of the IPv6 lookup pipeline
 ├── baselines/              # Comparison algorithms
 │   ├── scamptrie/          # SCAMP-Trie evaluation wrapper (run.sh)
 │   ├── olp/                # Optimal Leaf Push [Jiang & Prasanna, HOTI 2007]
